@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-11-29T13:35:08.585Z",
+ "generated": "2026-11-29T22:44:34.497Z",
  "stories": [
   {
    "id": "intl-20261105-96b6fd",
@@ -285,41 +285,6 @@
    },
    "published": "2026-10-02T12:30:00Z",
    "event": "2026-10-02T12:30:00Z",
-   "verified": "2026-10-12T01:30:00Z",
-   "updates": []
-  },
-  {
-   "id": "earnings-20260930-mu",
-   "cat": "earnings",
-   "status": "report",
-   "sig": 70,
-   "thread": "earn:MU",
-   "origin": "manual",
-   "parties": [
-    "Micron Technology"
-   ],
-   "hook": "Micron's quarterly revenue jumps nearly fivefold on AI demand",
-   "what": "Micron reported quarterly revenue of $54.23 billion, up from $11.32 billion a year earlier, and guided to about $61.5 billion next quarter.",
-   "why": "Memory chips feed AI data centers, so this shows AI spending reaching suppliers.",
-   "ib": "Growth this fast makes trailing multiples look cheap, so bankers lean on forward estimates.",
-   "chain": [
-    "Earnings",
-    "Forecasts",
-    "Forward multiple",
-    "Valuation"
-   ],
-   "ctx": "Memory chips are famously cyclical: booms have often been followed by price drops, so analysts argue over normalized earnings.",
-   "concepts": [
-    "xv8",
-    "xv7",
-    "xd22"
-   ],
-   "src": {
-    "name": "Micron Technology (SEC filing)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
-   },
-   "published": "2026-09-30T20:00:00Z",
-   "event": "2026-09-30T20:00:00Z",
    "verified": "2026-10-12T01:30:00Z",
    "updates": []
   },
