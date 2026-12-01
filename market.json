@@ -1,7 +1,45 @@
 {
  "v": 1,
- "generated": "2026-11-29T22:44:34.497Z",
+ "generated": "2026-12-01T02:41:32.120Z",
  "stories": [
+  {
+   "id": "ma-20261130-ef2360",
+   "key": "gnw:https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html",
+   "cat": "ma",
+   "status": "completed",
+   "sig": 69,
+   "hook": "Forvia completes the sale of its Interiors business to Apollo funds.",
+   "what": "Forvia completed the sale of its Interiors Business Group to Apollo funds at an enterprise value of €1.82 billion, reducing net debt by €1.1 billion.",
+   "why": "Selling non-core assets generates cash to pay down debt, lowering interest expenses and improving financial flexibility.",
+   "ib": "Deleveraging cuts interest expense, directly improving net income and expanding equity value relative to enterprise value.",
+   "chain": [
+    "Asset sale",
+    "Debt repayment",
+    "Lower interest",
+    "Higher equity value"
+   ],
+   "ctx": "Large industrial and automotive firms frequently divest non-core segments to streamline operations, optimize capital allocation, and reduce leverage following major acquisitions.",
+   "concepts": [
+    "xe3",
+    "xe15",
+    "xm1"
+   ],
+   "src": {
+    "name": "GlobeNewswire",
+    "url": "https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html"
+   },
+   "published": "2026-11-30T16:45:00.000Z",
+   "event": null,
+   "verified": "2026-12-01T02:41:32.120Z",
+   "thread": null,
+   "origin": "auto",
+   "writer": "gemini-flash-lite-latest",
+   "updates": [],
+   "parties": [
+    "FORVIA",
+    "Apollo"
+   ]
+  },
   {
    "id": "intl-20261105-96b6fd",
    "key": "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
@@ -29,7 +67,7 @@
    },
    "published": "2026-11-05T12:00:00.000Z",
    "event": null,
-   "verified": "2026-11-29T13:35:08.585Z",
+   "verified": "2026-12-01T02:41:32.120Z",
    "thread": "boe",
    "origin": "auto",
    "writer": "gemini-flash-latest",
@@ -216,7 +254,7 @@
    },
    "published": "2026-10-05T12:00:00Z",
    "event": "2026-10-05T12:00:00Z",
-   "verified": "2026-11-29T13:35:08.585Z",
+   "verified": "2026-12-01T02:41:32.120Z",
    "updates": []
   },
   {
@@ -253,7 +291,7 @@
    },
    "published": "2026-10-05T06:00:00Z",
    "event": "2026-10-05T06:00:00Z",
-   "verified": "2026-11-29T13:35:08.585Z",
+   "verified": "2026-12-01T02:41:32.120Z",
    "updates": []
   },
   {
@@ -390,7 +428,7 @@
    },
    "published": "2026-09-16T18:00:00Z",
    "event": "2026-09-16T18:00:00Z",
-   "verified": "2026-11-29T13:35:08.585Z",
+   "verified": "2026-12-01T02:41:32.120Z",
    "updates": [
     {
      "t": "2026-10-07T18:00:00Z",
@@ -405,6 +443,7 @@
  ],
  "seenKeys": {
   "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm": 1795053304796,
-  "ust10:2026-11-20": 1795224969577
+  "ust10:2026-11-20": 1795224969577,
+  "gnw:https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html": 1796092892120
  }
 }

@@ -1,35 +1,35 @@
 {
- "generated": "2026-11-30T08:44:19.576Z",
+ "generated": "2026-12-01T02:41:32.120Z",
  "sources": {
   "fed": {
    "ok": true,
    "items": 0,
-   "ms": 103
+   "ms": 160
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 115
+   "ms": 320
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 18348
+   "ms": 17392
   },
   "edgarDeals": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 131
+   "ms": 300
   },
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 132
+   "ms": 192
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 34
+   "ms": 229
   },
   "edgarDealUpdates": {
    "ok": true,
@@ -39,30 +39,37 @@
   "ecb": {
    "ok": true,
    "items": 0,
-   "ms": 368
+   "ms": 467
   },
   "boe": {
    "ok": true,
    "items": 0,
-   "ms": 306
+   "ms": 328
   },
   "globenewswire": {
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 62
+   "ok": true,
+   "items": 1,
+   "ms": 930
   },
   "guardian": {
    "ok": true,
    "items": 0,
-   "ms": 1
+   "ms": 0
   }
  },
- "written": [],
+ "written": [
+  {
+   "id": "ma-20261130-ef2360",
+   "sig": 69,
+   "how": "gemini-flash-lite-latest",
+   "hook": "Forvia completes the sale of its Interiors business to Apollo funds."
+  }
+ ],
  "rejected": [],
  "updates": [],
- "reverified": 0,
+ "reverified": 4,
  "writer": "gemini",
- "live": 5,
- "total": 11,
+ "live": 6,
+ "total": 12,
  "valid": true
 }
