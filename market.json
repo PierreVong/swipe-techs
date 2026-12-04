@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-02T21:44:41.668Z",
+ "generated": "2026-12-04T01:14:30.384Z",
  "stories": [
   {
    "id": "ma-20261130-ef2360",
@@ -67,7 +67,7 @@
    },
    "published": "2026-11-05T12:00:00.000Z",
    "event": null,
-   "verified": "2026-12-02T21:44:41.668Z",
+   "verified": "2026-12-04T01:14:30.384Z",
    "thread": "boe",
    "origin": "auto",
    "writer": "gemini-flash-latest",
@@ -254,7 +254,7 @@
    },
    "published": "2026-10-05T12:00:00Z",
    "event": "2026-10-05T12:00:00Z",
-   "verified": "2026-12-02T21:44:41.668Z",
+   "verified": "2026-12-04T01:14:30.384Z",
    "updates": []
   },
   {
@@ -291,7 +291,7 @@
    },
    "published": "2026-10-05T06:00:00Z",
    "event": "2026-10-05T06:00:00Z",
-   "verified": "2026-12-02T21:44:41.668Z",
+   "verified": "2026-12-04T01:14:30.384Z",
    "updates": []
   },
   {
@@ -396,7 +396,7 @@
    },
    "published": "2026-09-16T18:00:00Z",
    "event": "2026-09-16T18:00:00Z",
-   "verified": "2026-12-02T21:44:41.668Z",
+   "verified": "2026-12-04T01:14:30.384Z",
    "updates": [
     {
      "t": "2026-10-07T18:00:00Z",
@@ -410,7 +410,6 @@
   }
  ],
  "seenKeys": {
-  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm": 1795053304796,
   "ust10:2026-11-20": 1795224969577,
   "gnw:https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html": 1796092892120
  }
