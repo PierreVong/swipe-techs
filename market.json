@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-04T01:14:30.384Z",
+ "generated": "2026-12-05T08:05:09.236Z",
  "stories": [
   {
    "id": "ma-20261130-ef2360",
@@ -67,7 +67,7 @@
    },
    "published": "2026-11-05T12:00:00.000Z",
    "event": null,
-   "verified": "2026-12-04T01:14:30.384Z",
+   "verified": "2026-12-05T08:05:09.236Z",
    "thread": "boe",
    "origin": "auto",
    "writer": "gemini-flash-latest",
@@ -396,7 +396,7 @@
    },
    "published": "2026-09-16T18:00:00Z",
    "event": "2026-09-16T18:00:00Z",
-   "verified": "2026-12-04T01:14:30.384Z",
+   "verified": "2026-12-05T08:05:09.236Z",
    "updates": [
     {
      "t": "2026-10-07T18:00:00Z",
@@ -410,7 +410,6 @@
   }
  ],
  "seenKeys": {
-  "ust10:2026-11-20": 1795224969577,
   "gnw:https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html": 1796092892120
  }
 }
