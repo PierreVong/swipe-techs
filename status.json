@@ -1,66 +1,66 @@
 {
- "generated": "2026-12-07T08:37:08.818Z",
+ "generated": "2026-12-08T02:20:58.995Z",
  "sources": {
   "fed": {
    "ok": true,
    "items": 0,
-   "ms": 114
+   "ms": 159
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 191
+   "ms": 52
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 125
+   "ms": 74
   },
   "edgarDeals": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 96
+   "ms": 44
   },
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 172
+   "ms": 253
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 34
+   "ms": 665
   },
   "edgarDealUpdates": {
    "ok": true,
    "items": 0,
-   "ms": 1
+   "ms": 0
   },
   "ecb": {
    "ok": true,
    "items": 0,
-   "ms": 561
+   "ms": 278
   },
   "boe": {
    "ok": true,
    "items": 0,
-   "ms": 494
+   "ms": 124
   },
   "globenewswire": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 106
+   "ms": 44
   },
   "guardian": {
    "ok": true,
    "items": 0,
-   "ms": 1
+   "ms": 0
   }
  },
  "written": [],
  "rejected": [],
  "updates": [],
- "reverified": 0,
+ "reverified": 1,
  "writer": "gemini",
  "live": 3,
  "total": 11,
