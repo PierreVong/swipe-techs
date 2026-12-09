@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-08T02:20:58.995Z",
+ "generated": "2026-12-09T01:56:56.348Z",
  "stories": [
   {
    "id": "ma-20261130-ef2360",
@@ -150,38 +150,6 @@
     "Federal Reserve",
     "Federal Open Market Committee"
    ]
-  },
-  {
-   "id": "credit-20261009-ust10",
-   "cat": "credit",
-   "status": "data",
-   "sig": 75,
-   "thread": "ust10",
-   "origin": "manual",
-   "hook": "Borrowing costs keep climbing: the 10-year is at 5.24%",
-   "what": "The 10-year Treasury yield ended Oct. 9 at 5.24%, up from 4.79% on Sept. 1.",
-   "why": "It's the benchmark for mortgages and corporate bonds, so borrowing gets pricier.",
-   "ib": "It's the usual risk-free rate in a DCF: higher yield, higher cost of equity and WACC, lower valuations.",
-   "chain": [
-    "10-year yield",
-    "Risk-free rate",
-    "WACC",
-    "DCF value"
-   ],
-   "ctx": "With yields above 5%, debt-funded deals get harder: interest eats into EPS accretion and LBO returns.",
-   "concepts": [
-    "xd8",
-    "xd11",
-    "xl14"
-   ],
-   "src": {
-    "name": "U.S. Department of the Treasury",
-    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
-   },
-   "published": "2026-10-09T21:00:00Z",
-   "event": "2026-10-09T20:00:00Z",
-   "verified": "2026-10-12T01:30:00Z",
-   "updates": []
   },
   {
    "id": "ma-20261006-wbd",
