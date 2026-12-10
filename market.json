@@ -1,7 +1,46 @@
 {
  "v": 1,
- "generated": "2026-12-09T18:04:07.510Z",
+ "generated": "2026-12-10T08:54:43.722Z",
  "stories": [
+  {
+   "id": "fed-20261209-8151d9",
+   "key": "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "cat": "fed",
+   "status": "decision",
+   "sig": 100,
+   "hook": "Federal Reserve raises target interest rate by a quarter point",
+   "what": "The Federal Open Market Committee raised the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+   "why": "Higher interest rates increase borrowing costs across the economy, cooling spending and inflation.",
+   "ib": "A higher risk-free rate directly raises the discount rate in DCF models, reducing present values.",
+   "chain": [
+    "Rate hike",
+    "Risk-free rate",
+    "WACC",
+    "DCF value"
+   ],
+   "ctx": "Interest rate decisions by central banks set the baseline cost of capital for all corporate valuations.",
+   "concepts": [
+    "xd8",
+    "xd9",
+    "xd14"
+   ],
+   "src": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   "published": "2026-12-09T19:00:00.000Z",
+   "event": null,
+   "verified": "2026-12-10T08:54:43.722Z",
+   "thread": "fomc",
+   "origin": "auto",
+   "writer": "gemini-flash-lite-latest",
+   "updates": [],
+   "evergreen": true,
+   "parties": [
+    "Federal Reserve",
+    "Federal Open Market Committee"
+   ]
+  },
   {
    "id": "ma-20261130-ef2360",
    "key": "gnw:https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html",
@@ -378,6 +417,7 @@
   }
  ],
  "seenKeys": {
-  "gnw:https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html": 1796092892120
+  "gnw:https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html": 1796092892120,
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1796892883722
  }
 }
