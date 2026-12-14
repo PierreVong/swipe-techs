@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-13T08:44:48.629Z",
+ "generated": "2026-12-14T03:52:16.705Z",
  "stories": [
   {
    "id": "fed-20261209-8151d9",
@@ -302,41 +302,6 @@
    "updates": []
   },
   {
-   "id": "ipo-20260929-accv",
-   "cat": "ipo",
-   "status": "priced",
-   "sig": 66,
-   "thread": "ipo:accv",
-   "origin": "manual",
-   "parties": [
-    "Accelevation"
-   ],
-   "hook": "A private-equity-backed IPO prices at $18 a share",
-   "what": "Accelevation priced 30 million shares at $18.00 on Nasdaq (ACCV). Two-thirds were sold by holders affiliated with Olympus Partners.",
-   "why": "Most shares came from the owners, not the company: a PE firm starting to cash out.",
-   "ib": "An IPO is a PE exit route: selling in stages locks in returns while keeping some upside.",
-   "chain": [
-    "PE owner",
-    "IPO",
-    "Partial exit",
-    "IRR"
-   ],
-   "ctx": "Bankers watch PE-backed listings: when funds can exit through IPOs, they return cash and raise money for new deals.",
-   "concepts": [
-    "xl24",
-    "xl19",
-    "xv1"
-   ],
-   "src": {
-    "name": "GlobeNewswire (Accelevation)",
-    "url": "https://www.globenewswire.com/news-release/2026/09/29/3371460/0/en/accelevation-announces-pricing-of-initial-public-offering.html"
-   },
-   "published": "2026-09-29T23:04:00Z",
-   "event": "2026-09-29T23:04:00Z",
-   "verified": "2026-10-12T01:30:00Z",
-   "updates": []
-  },
-  {
    "id": "pe-20260921-priority",
    "cat": "pe",
    "status": "announced",
@@ -403,7 +368,7 @@
    },
    "published": "2026-09-16T18:00:00Z",
    "event": "2026-09-16T18:00:00Z",
-   "verified": "2026-12-12T19:52:39.574Z",
+   "verified": "2026-12-14T03:52:16.705Z",
    "updates": [
     {
      "t": "2026-10-07T18:00:00Z",
