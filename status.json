@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-14T21:14:21.633Z",
+ "generated": "2026-12-15T19:40:22.240Z",
  "sources": {
   "fed": {
    "ok": true,
    "items": 0,
-   "ms": 87
+   "ms": 337
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 178
+   "ms": 92
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 170
+   "ms": 210
   },
   "edgarDeals": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 69
+   "ms": 205
   },
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 308
+   "ms": 102
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 82
+   "ms": 85
   },
   "edgarDealUpdates": {
    "ok": true,
@@ -39,22 +39,22 @@
   "ecb": {
    "ok": true,
    "items": 0,
-   "ms": 374
+   "ms": 419
   },
   "boe": {
    "ok": true,
    "items": 0,
-   "ms": 338
+   "ms": 392
   },
   "globenewswire": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 156
+   "ms": 94
   },
   "guardian": {
    "ok": true,
    "items": 0,
-   "ms": 1
+   "ms": 0
   }
  },
  "written": [],
