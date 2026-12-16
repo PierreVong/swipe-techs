@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-15T19:40:22.240Z",
+ "generated": "2026-12-16T09:14:17.554Z",
  "stories": [
   {
    "id": "fed-20261209-8151d9",
@@ -30,7 +30,7 @@
    },
    "published": "2026-12-09T19:00:00.000Z",
    "event": null,
-   "verified": "2026-12-14T21:14:21.633Z",
+   "verified": "2026-12-16T09:14:17.554Z",
    "thread": "fomc",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
