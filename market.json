@@ -1,7 +1,44 @@
 {
  "v": 1,
- "generated": "2026-12-17T15:13:02.427Z",
+ "generated": "2026-12-17T20:39:08.807Z",
  "stories": [
+  {
+   "id": "intl-20261217-87bf50",
+   "key": "ecb:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "cat": "intl",
+   "status": "decision",
+   "sig": 82,
+   "hook": "European Central Bank raises key policy rates by 25 basis points",
+   "what": "The European Central Bank raised its three key interest rates by 25 basis points, lifting the deposit facility rate to 2.75%.",
+   "why": "Persistent energy pressures are lifting projected inflation, prompting policymakers to tighten financing conditions.",
+   "ib": "Higher benchmark rates raise European corporate cost of debt, lifting WACC and discounting DCF valuations.",
+   "chain": [
+    "Rate hike",
+    "Cost of debt",
+    "WACC",
+    "DCF valuations"
+   ],
+   "ctx": "Central banks tighten policy during supply-driven inflationary shocks despite downside risks to economic growth.",
+   "concepts": [
+    "xd8",
+    "xd24"
+   ],
+   "src": {
+    "name": "European Central Bank",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   },
+   "published": "2026-12-17T13:15:00.000Z",
+   "event": null,
+   "verified": "2026-12-17T20:39:08.807Z",
+   "thread": "ecb",
+   "origin": "auto",
+   "writer": "gemini-flash-latest",
+   "updates": [],
+   "uncertain": "Rate increases take effect on December 23, 2026.",
+   "parties": [
+    "European Central Bank"
+   ]
+  },
   {
    "id": "intl-20261217-a31883",
    "key": "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
@@ -422,6 +459,7 @@
  ],
  "seenKeys": {
   "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1796892883722,
-  "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026": 1797520382427
+  "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026": 1797520382427,
+  "ecb:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html": 1797539948807
  }
 }
