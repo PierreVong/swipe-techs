@@ -1,7 +1,46 @@
 {
  "v": 1,
- "generated": "2026-12-16T21:15:05.525Z",
+ "generated": "2026-12-17T15:13:02.427Z",
  "stories": [
+  {
+   "id": "intl-20261217-a31883",
+   "key": "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "cat": "intl",
+   "status": "decision",
+   "sig": 78,
+   "hook": "Bank of England maintains Bank Rate at 4% in December",
+   "what": "The Bank of England's Monetary Policy Committee voted by a majority of 5-4 to maintain Bank Rate at 4%.",
+   "why": "Central bank rates set the baseline cost of borrowing, which ripples through corporate debt and equity valuations.",
+   "ib": "Changes in the risk-free rate directly alter the cost of debt and WACC in DCF valuation models.",
+   "chain": [
+    "Bank Rate",
+    "Cost of debt",
+    "WACC",
+    "DCF value"
+   ],
+   "ctx": "Central bank rate decisions anchor borrowing costs across the economy, driving changes in corporate financing and valuation multiples.",
+   "concepts": [
+    "xd9",
+    "xd12"
+   ],
+   "src": {
+    "name": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+   },
+   "published": "2026-12-17T12:00:00.000Z",
+   "event": null,
+   "verified": "2026-12-17T15:13:02.427Z",
+   "thread": "boe",
+   "origin": "auto",
+   "writer": "gemini-flash-lite-latest",
+   "updates": [],
+   "evergreen": true,
+   "hist": "Monetary policy decisions by major central banks dictate the risk-free rate, serving as the foundational anchor for all global asset pricing.",
+   "parties": [
+    "Bank of England",
+    "Monetary Policy Committee"
+   ]
+  },
   {
    "id": "fed-20261209-8151d9",
    "key": "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -30,7 +69,7 @@
    },
    "published": "2026-12-09T19:00:00.000Z",
    "event": null,
-   "verified": "2026-12-16T09:14:17.554Z",
+   "verified": "2026-12-17T15:13:02.427Z",
    "thread": "fomc",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
@@ -382,6 +421,7 @@
   }
  ],
  "seenKeys": {
-  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1796892883722
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1796892883722,
+  "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026": 1797520382427
  }
 }
