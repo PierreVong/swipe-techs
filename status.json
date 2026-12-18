@@ -1,73 +1,66 @@
 {
- "generated": "2026-12-18T15:08:30.583Z",
+ "generated": "2026-12-18T20:38:26.570Z",
  "sources": {
   "fed": {
    "ok": true,
    "items": 0,
-   "ms": 228
+   "ms": 388
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 140
+   "ms": 273
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 153
+   "ms": 225
   },
   "edgarDeals": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 148
+   "ms": 130
   },
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 202
+   "ms": 170
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 181
+   "ms": 141
   },
   "edgarDealUpdates": {
    "ok": true,
    "items": 0,
-   "ms": 0
+   "ms": 1
   },
   "ecb": {
    "ok": true,
    "items": 1,
-   "ms": 790
+   "ms": 716
   },
   "boe": {
    "ok": true,
    "items": 1,
-   "ms": 313
+   "ms": 723
   },
   "globenewswire": {
-   "ok": true,
-   "items": 1,
-   "ms": 1875
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 227
   },
   "guardian": {
    "ok": true,
    "items": 0,
-   "ms": 1
+   "ms": 0
   }
  },
- "written": [
-  {
-   "id": "ma-20261218-55dfdc",
-   "sig": 69,
-   "how": "gemini-flash-lite-latest",
-   "hook": "Progressive reaches definitive agreement to acquire Fetch Pet Insurance"
-  }
- ],
+ "written": [],
  "rejected": [],
  "updates": [],
- "reverified": 1,
+ "reverified": 2,
  "writer": "gemini",
  "live": 7,
  "total": 13,
