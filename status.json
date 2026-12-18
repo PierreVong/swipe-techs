@@ -1,55 +1,55 @@
 {
- "generated": "2026-12-17T20:39:08.807Z",
+ "generated": "2026-12-18T05:38:50.799Z",
  "sources": {
   "fed": {
    "ok": true,
    "items": 0,
-   "ms": 156
+   "ms": 395
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 66
+   "ms": 38
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 146
+   "ms": 259
   },
   "edgarDeals": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 222
+   "ms": 58
   },
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 51
+   "ms": 239
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 146
+   "ms": 31
   },
   "edgarDealUpdates": {
    "ok": true,
    "items": 0,
-   "ms": 0
+   "ms": 1
   },
   "ecb": {
    "ok": true,
    "items": 1,
-   "ms": 482
+   "ms": 1005
   },
   "boe": {
    "ok": true,
    "items": 1,
-   "ms": 491
+   "ms": 534
   },
   "globenewswire": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 140
+   "ms": 78
   },
   "guardian": {
    "ok": true,
@@ -57,17 +57,10 @@
    "ms": 0
   }
  },
- "written": [
-  {
-   "id": "intl-20261217-87bf50",
-   "sig": 82,
-   "how": "gemini-flash-latest",
-   "hook": "European Central Bank raises key policy rates by 25 basis points"
-  }
- ],
+ "written": [],
  "rejected": [],
  "updates": [],
- "reverified": 0,
+ "reverified": 1,
  "writer": "gemini",
  "live": 6,
  "total": 12,
