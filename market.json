@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-18T20:38:26.570Z",
+ "generated": "2026-12-19T05:29:01.278Z",
  "stories": [
   {
    "id": "ma-20261218-55dfdc",
@@ -68,7 +68,7 @@
    },
    "published": "2026-12-17T13:15:00.000Z",
    "event": null,
-   "verified": "2026-12-17T20:39:08.807Z",
+   "verified": "2026-12-19T05:29:01.278Z",
    "thread": "ecb",
    "origin": "auto",
    "writer": "gemini-flash-latest",
