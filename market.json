@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-19T23:12:09.322Z",
+ "generated": "2026-12-20T14:40:41.616Z",
  "stories": [
   {
    "id": "ma-20261218-55dfdc",
@@ -68,7 +68,7 @@
    },
    "published": "2026-12-17T13:15:00.000Z",
    "event": null,
-   "verified": "2026-12-19T05:29:01.278Z",
+   "verified": "2026-12-20T14:40:41.616Z",
    "thread": "ecb",
    "origin": "auto",
    "writer": "gemini-flash-latest",
@@ -417,42 +417,6 @@
    "updates": []
   },
   {
-   "id": "pe-20260921-priority",
-   "cat": "pe",
-   "status": "announced",
-   "sig": 66,
-   "thread": "deal:priority",
-   "origin": "manual",
-   "parties": [
-    "Priority Technology Holdings"
-   ],
-   "hook": "Priority Technology's CEO leads a $1.6 billion buyout",
-   "what": "A group led by CEO Thomas Priore will buy the payments firm for $8.05 a share: a $1.6 billion enterprise value.",
-   "uncertain": "Needs unaffiliated holders' approval; expected in the first half of 2027.",
-   "why": "Insiders buying out public holders have to show the price is fair.",
-   "ib": "Backed by Searchlight Capital equity, it's a management buyout: returns hinge on debt paydown and the exit.",
-   "chain": [
-    "Take-private",
-    "Leverage",
-    "Debt paydown",
-    "IRR"
-   ],
-   "ctx": "Management buyouts show the LBO toolkit in miniature: borrowed money, a premium for public holders, a plan to sell later.",
-   "concepts": [
-    "xl1",
-    "xl4",
-    "xl11"
-   ],
-   "src": {
-    "name": "Priority Technology Holdings (SEC filing)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026101651/ea030604701ex99-1.htm"
-   },
-   "published": "2026-09-21T12:00:00Z",
-   "event": "2026-09-21T12:00:00Z",
-   "verified": "2026-10-12T01:30:00Z",
-   "updates": []
-  },
-  {
    "id": "fed-20260916-hike",
    "cat": "fed",
    "status": "decision",
@@ -483,7 +447,7 @@
    },
    "published": "2026-09-16T18:00:00Z",
    "event": "2026-09-16T18:00:00Z",
-   "verified": "2026-12-19T14:22:57.516Z",
+   "verified": "2026-12-20T14:40:41.616Z",
    "updates": [
     {
      "t": "2026-10-07T18:00:00Z",
