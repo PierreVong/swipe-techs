@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-20T14:40:41.616Z",
+ "generated": "2026-12-20T23:42:40.060Z",
  "stories": [
   {
    "id": "ma-20261218-55dfdc",
@@ -105,7 +105,7 @@
    },
    "published": "2026-12-17T12:00:00.000Z",
    "event": null,
-   "verified": "2026-12-19T23:12:09.322Z",
+   "verified": "2026-12-20T23:42:40.060Z",
    "thread": "boe",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
@@ -145,7 +145,7 @@
    },
    "published": "2026-12-09T19:00:00.000Z",
    "event": null,
-   "verified": "2026-12-19T23:12:09.322Z",
+   "verified": "2026-12-20T23:42:40.060Z",
    "thread": "fomc",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
