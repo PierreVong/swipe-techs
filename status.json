@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-22T02:14:11.752Z",
+ "generated": "2026-12-22T11:49:46.713Z",
  "sources": {
   "fed": {
    "ok": true,
    "items": 0,
-   "ms": 120
+   "ms": 621
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 181
+   "ms": 88
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 307
+   "ms": 182
   },
   "edgarDeals": {
    "ok": false,
@@ -24,48 +24,43 @@
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 119
+   "ms": 154
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 87
+   "ms": 89
   },
   "edgarDealUpdates": {
    "ok": true,
    "items": 0,
-   "ms": 0
+   "ms": 1
   },
   "ecb": {
    "ok": true,
    "items": 0,
-   "ms": 468
+   "ms": 382
   },
   "boe": {
    "ok": true,
    "items": 0,
-   "ms": 50
+   "ms": 355
   },
   "globenewswire": {
-   "ok": true,
-   "items": 1,
-   "ms": 1084
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 58
   },
   "guardian": {
    "ok": true,
    "items": 0,
-   "ms": 1
+   "ms": 0
   }
  },
  "written": [],
- "rejected": [
-  {
-   "key": "gnw:https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
-   "why": "summarizer unavailable"
-  }
- ],
+ "rejected": [],
  "updates": [],
- "reverified": 4,
+ "reverified": 0,
  "writer": "gemini",
  "live": 7,
  "total": 12,
