@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-23T00:34:54.593Z",
+ "generated": "2026-12-23T11:40:08.993Z",
  "sources": {
   "fed": {
    "ok": true,
    "items": 0,
-   "ms": 141
+   "ms": 147
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 97
+   "ms": 215
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 302
+   "ms": 145
   },
   "edgarDeals": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 262
+   "ms": 177
   },
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 160
+   "ms": 195
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 93
+   "ms": 72
   },
   "edgarDealUpdates": {
    "ok": true,
@@ -39,17 +39,17 @@
   "ecb": {
    "ok": true,
    "items": 0,
-   "ms": 488
+   "ms": 469
   },
   "boe": {
    "ok": true,
    "items": 0,
-   "ms": 274
+   "ms": 89
   },
   "globenewswire": {
    "ok": true,
    "items": 1,
-   "ms": 1036
+   "ms": 4442
   },
   "guardian": {
    "ok": true,
@@ -57,17 +57,10 @@
    "ms": 0
   }
  },
- "written": [
-  {
-   "id": "pe-20261222-d721bb",
-   "sig": 72,
-   "how": "gemini-flash-lite-latest",
-   "hook": "ArcLight and North Carolina Investment Authority acquire hydro portfolio."
-  }
- ],
+ "written": [],
  "rejected": [],
  "updates": [],
- "reverified": 0,
+ "reverified": 4,
  "writer": "gemini",
  "live": 8,
  "total": 13,
