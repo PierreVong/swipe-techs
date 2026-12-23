@@ -1,7 +1,47 @@
 {
  "v": 1,
- "generated": "2026-12-22T19:28:33.113Z",
+ "generated": "2026-12-23T00:34:54.593Z",
  "stories": [
+  {
+   "id": "pe-20261222-d721bb",
+   "key": "gnw:https://www.globenewswire.com/news-release/2026/12/22/3426500/0/en/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-u-s-hydroelectric-portfolio.html",
+   "cat": "pe",
+   "status": "completed",
+   "sig": 72,
+   "hook": "ArcLight and North Carolina Investment Authority acquire hydro portfolio.",
+   "what": "ArcLight and the North Carolina Investment Authority acquired a 65% interest in Brookfield's 714 MW U.S. hydroelectric portfolio, valued at an implied enterprise value of $3.4 billion.",
+   "why": "Power infrastructure assets with contracted cash flows provide steady, low-risk yields for institutional investors.",
+   "ib": "Private equity buyers evaluate infrastructure enterprise value and cash flow visibility to generate strong long-term returns.",
+   "chain": [
+    "Contracted cash flows",
+    "Enterprise value",
+    "Infrastructure returns",
+    "Private equity"
+   ],
+   "ctx": "Infrastructure assets with long-term power purchase agreements offer defensive characteristics and stable cash generation for large pension funds.",
+   "concepts": [
+    "xl1",
+    "xe1",
+    "xd6"
+   ],
+   "src": {
+    "name": "GlobeNewswire",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3426500/0/en/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-u-s-hydroelectric-portfolio.html"
+   },
+   "published": "2026-12-22T22:00:00.000Z",
+   "event": null,
+   "verified": "2026-12-23T00:34:54.593Z",
+   "thread": null,
+   "origin": "auto",
+   "writer": "gemini-flash-lite-latest",
+   "updates": [],
+   "parties": [
+    "ArcLight Capital Partners",
+    "North Carolina Investment Authority",
+    "Brookfield Asset Management Ltd",
+    "Brookfield Renewable Partners"
+   ]
+  },
   {
    "id": "ma-20261218-55dfdc",
    "key": "gnw:https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html",
@@ -464,6 +504,7 @@
   "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1796892883722,
   "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026": 1797520382427,
   "ecb:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html": 1797539948807,
-  "gnw:https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html": 1797606510583
+  "gnw:https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html": 1797606510583,
+  "gnw:https://www.globenewswire.com/news-release/2026/12/22/3426500/0/en/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-u-s-hydroelectric-portfolio.html": 1797986094593
  }
 }
