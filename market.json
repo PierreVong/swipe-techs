@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-24T00:30:53.578Z",
+ "generated": "2026-12-24T11:44:10.169Z",
  "stories": [
   {
    "id": "pe-20261222-d721bb",
@@ -145,7 +145,7 @@
    },
    "published": "2026-12-17T12:00:00.000Z",
    "event": null,
-   "verified": "2026-12-23T11:40:08.993Z",
+   "verified": "2026-12-24T11:44:10.169Z",
    "thread": "boe",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
@@ -185,7 +185,7 @@
    },
    "published": "2026-12-09T19:00:00.000Z",
    "event": null,
-   "verified": "2026-12-23T11:40:08.993Z",
+   "verified": "2026-12-24T11:44:10.169Z",
    "thread": "fomc",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
@@ -501,7 +501,6 @@
   }
  ],
  "seenKeys": {
-  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1796892883722,
   "boe:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026": 1797520382427,
   "ecb:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html": 1797539948807,
   "gnw:https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html": 1797606510583,
