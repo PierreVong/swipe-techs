@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-27T15:28:12.872Z",
+ "generated": "2026-12-27T20:48:12.866Z",
  "stories": [
   {
    "id": "pe-20261222-d721bb",
@@ -145,7 +145,7 @@
    },
    "published": "2026-12-17T12:00:00.000Z",
    "event": null,
-   "verified": "2026-12-26T20:12:54.682Z",
+   "verified": "2026-12-27T20:48:12.866Z",
    "thread": "boe",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
@@ -185,7 +185,7 @@
    },
    "published": "2026-12-09T19:00:00.000Z",
    "event": null,
-   "verified": "2026-12-26T20:12:54.682Z",
+   "verified": "2026-12-27T20:48:12.866Z",
    "thread": "fomc",
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
@@ -306,43 +306,6 @@
    "parties": [
     "European Central Bank",
     "Governing Council"
-   ]
-  },
-  {
-   "id": "fed-20261028-652598",
-   "key": "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-   "cat": "fed",
-   "status": "decision",
-   "sig": 100,
-   "hook": "Fed leaves benchmark rate unchanged at 3-3/4 to 4 percent",
-   "what": "The Federal Reserve maintained its benchmark rate at 3-3/4 to 4 percent in a 10-2 vote, with two members dissenting.",
-   "why": "Steady policy rates stabilize borrowing conditions while officials assess persistent inflation and economic momentum.",
-   "ib": "The federal funds rate anchors the risk-free rate, directly shaping corporate cost of debt and WACC in DCFs.",
-   "chain": [
-    "Rate hold",
-    "Risk-free rate",
-    "Cost of debt",
-    "WACC"
-   ],
-   "ctx": "Central bank rate decisions determine the baseline cost of capital across credit markets and corporate valuation models.",
-   "concepts": [
-    "xd8",
-    "xd9"
-   ],
-   "src": {
-    "name": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
-   },
-   "published": "2026-10-28T18:00:00.000Z",
-   "event": null,
-   "verified": "2026-11-27T00:40:50.727Z",
-   "thread": "fomc",
-   "origin": "auto",
-   "writer": "gemini-flash-latest",
-   "updates": [],
-   "parties": [
-    "Federal Reserve",
-    "Federal Open Market Committee"
    ]
   },
   {
