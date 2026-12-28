@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-27T20:48:12.866Z",
+ "generated": "2026-12-28T07:00:28.148Z",
  "stories": [
   {
    "id": "pe-20261222-d721bb",
@@ -30,7 +30,7 @@
    },
    "published": "2026-12-22T22:00:00.000Z",
    "event": null,
-   "verified": "2026-12-23T00:34:54.593Z",
+   "verified": "2026-12-28T07:00:28.148Z",
    "thread": null,
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
@@ -79,7 +79,8 @@
     "The Progressive Corporation",
     "Fetch Pet Insurance",
     "Warburg Pincus"
-   ]
+   ],
+   "broken": "2026-12-28T07:00:28.148Z"
   },
   {
    "id": "intl-20261217-87bf50",
@@ -224,7 +225,7 @@
    },
    "published": "2026-11-30T16:45:00.000Z",
    "event": null,
-   "verified": "2026-12-23T11:40:08.993Z",
+   "verified": "2026-12-28T07:00:28.148Z",
    "thread": null,
    "origin": "auto",
    "writer": "gemini-flash-lite-latest",
