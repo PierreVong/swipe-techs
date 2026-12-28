@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-28T07:00:28.148Z",
+ "generated": "2026-12-28T19:15:00.843Z",
  "stories": [
   {
    "id": "pe-20261222-d721bb",
@@ -109,7 +109,7 @@
    },
    "published": "2026-12-17T13:15:00.000Z",
    "event": null,
-   "verified": "2026-12-27T15:28:12.872Z",
+   "verified": "2026-12-28T19:15:00.843Z",
    "thread": "ecb",
    "origin": "auto",
    "writer": "gemini-flash-latest",
@@ -273,43 +273,6 @@
    ]
   },
   {
-   "id": "intl-20261029-8b12a7",
-   "key": "ecb:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
-   "cat": "intl",
-   "status": "decision",
-   "sig": 77,
-   "hook": "ECB holds interest rates steady amid energy price shock",
-   "what": "The ECB kept interest rates unchanged, holding the deposit facility, main refinancing, and marginal lending rates at 2.50%, 2.65%, and 2.90%.",
-   "why": "Holding rates balances upside inflation risks from energy shocks against downside risks to economic growth.",
-   "ib": "Benchmark policy rates determine base borrowing yields, directly establishing the cost of debt in European DCF models.",
-   "chain": [
-    "Policy rate",
-    "Risk-free rate",
-    "Cost of debt",
-    "WACC"
-   ],
-   "ctx": "Central banks pause rate changes when energy supply shocks create conflicting risks for inflation and growth.",
-   "concepts": [
-    "xd24",
-    "xd8"
-   ],
-   "src": {
-    "name": "European Central Bank",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
-   },
-   "published": "2026-10-29T13:15:00.000Z",
-   "event": null,
-   "verified": "2026-11-28T08:06:19.142Z",
-   "thread": "ecb",
-   "origin": "auto",
-   "writer": "gemini-flash-latest",
-   "updates": [],
-   "parties": [
-    "European Central Bank",
-    "Governing Council"
-   ]
-  },
-  {
    "id": "ma-20261006-wbd",
    "cat": "ma",
    "status": "completed",
@@ -451,7 +414,7 @@
    },
    "published": "2026-09-16T18:00:00Z",
    "event": "2026-09-16T18:00:00Z",
-   "verified": "2026-12-27T15:28:12.872Z",
+   "verified": "2026-12-28T19:15:00.843Z",
    "updates": [
     {
      "t": "2026-10-07T18:00:00Z",
