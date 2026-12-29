@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-29T03:03:43.096Z",
+ "generated": "2026-12-29T22:16:33.782Z",
  "stories": [
   {
    "id": "pe-20261222-d721bb",
@@ -109,7 +109,7 @@
    },
    "published": "2026-12-17T13:15:00.000Z",
    "event": null,
-   "verified": "2026-12-28T19:15:00.843Z",
+   "verified": "2026-12-29T22:16:33.782Z",
    "thread": "ecb",
    "origin": "auto",
    "writer": "gemini-flash-latest",
@@ -414,7 +414,7 @@
    },
    "published": "2026-09-16T18:00:00Z",
    "event": "2026-09-16T18:00:00Z",
-   "verified": "2026-12-28T19:15:00.843Z",
+   "verified": "2026-12-29T22:16:33.782Z",
    "updates": [
     {
      "t": "2026-10-07T18:00:00Z",
