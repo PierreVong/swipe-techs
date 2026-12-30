@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-30T17:05:57.393Z",
+ "generated": "2026-12-30T22:14:42.764Z",
  "sources": {
   "fed": {
    "ok": true,
-   "items": 0,
-   "ms": 124
+   "items": 1,
+   "ms": 281
   },
   "bls": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 239
+   "ms": 144
   },
   "treasury": {
    "ok": true,
    "items": 0,
-   "ms": 123
+   "ms": 209
   },
   "edgarDeals": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 191
+   "ms": 109
   },
   "edgarIpos": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 95
+   "ms": 164
   },
   "edgarEarnings": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 554
+   "ms": 125
   },
   "edgarDealUpdates": {
    "ok": true,
@@ -39,17 +39,17 @@
   "ecb": {
    "ok": true,
    "items": 0,
-   "ms": 813
+   "ms": 602
   },
   "boe": {
    "ok": true,
    "items": 0,
-   "ms": 596
+   "ms": 566
   },
   "globenewswire": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 222
+   "ms": 59
   },
   "guardian": {
    "ok": true,
@@ -58,7 +58,12 @@
   }
  },
  "written": [],
- "rejected": [],
+ "rejected": [
+  {
+   "key": "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "why": "not significant: The source is a routine administrative release announcing the publication of FOMC meeting minutes without detailing any "
+  }
+ ],
  "updates": [],
  "reverified": 0,
  "writer": "gemini",
